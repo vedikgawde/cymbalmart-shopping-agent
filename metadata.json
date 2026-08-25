@@ -1,0 +1,6 @@
+{
+  "name": "CymbalMart Shopping Agent",
+  "description": "AI-powered CymbalMart party planning and shopping agent tailored for busy hosts. Converts event intent into a curated, budget-conscious shopping list across the 3-step CUJ: Define Event, Review List, and Refine & Checkout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
